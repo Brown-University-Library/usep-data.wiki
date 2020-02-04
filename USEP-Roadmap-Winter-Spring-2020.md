@@ -1,6 +1,6 @@
 ## Summary
 
-USEP is receiving renewed attention because the department has funded a graduate student proctor and an undergraduate encoder. Although most of their work is devoted to cleaning up old content and adding new inscriptions and images, this has resulted in weekly meetings, and a plan to resume work on the display and infrastructure. The proctorship will be an ongoing position. Work this semester will focus on data, mostly carried out by Gaia and Sophia, with Scott's assistance. Other areas that need attention are the search functionality, reviewing the Oxygen Author mode, updating the Epidoc XSL used for display, 
+USEP is receiving renewed attention because the department has funded a graduate student proctor and an undergraduate encoder. Although most of their work is devoted to cleaning up old content and adding new inscriptions and images, this has resulted in weekly meetings, and a plan to resume work on the display and infrastructure. The proctorship will be an ongoing position. Work this semester will focus on data, mostly carried out by Gaia and Sophia, with Scott's assistance. Other areas that need attention are the search functionality, reviewing the Oxygen Author mode, updating the Epidoc XSL used for display, adding encoding documentation. John Bodel and Scott DiGiulio will be teaching the Roman epigraphy seminar at the American Academy in Rome (AAR) this summer so components relevant to that work need to be finished by end of May.
 
 _People_
 * Gaia Gianni (Graduate proctor: text encoding, documentation, proofreading)
@@ -34,8 +34,8 @@ _Repositories and Issues_
 ## Display and Framework
 * Mostly make changes requested by John Bodel to inscription display page (in issues)
 * Update and test latest Epidoc stylesheets (EM, SJD) (10 hours)
-* Add more language handling (will require modifications in Oxygen, inscription display and perhaps framework) (EM, SJD, maybe BD)
-* Make search page work (BD, EM, SJD)
+* Add metadata capabilities for more languages - Etruscan, Rhetic (will require modifications in Oxygen, inscription display and perhaps framework) (EM, SJD, maybe BD)
+* Make search page work (BD, EM, SJD) 
     This is a largish and important component that should have priority. The search page has never worked correctly. This requires effort from Birkin, possibly with EM to make adjustments to the Solr scripts and fields. A student could be part of this effort, working under BD's supervision.
 
 ## Encoding Documentation (GG, some contributions from SJD, EM)
