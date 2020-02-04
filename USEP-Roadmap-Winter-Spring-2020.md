@@ -1,0 +1,45 @@
+## Summary
+
+USEP is receiving renewed attention because the department has funded a graduate student proctor and an undergraduate encoder. Although most of their work is devoted to cleaning up old content and adding new inscriptions and images, this has resulted in weekly meetings, and a plan to resume work on the display and infrastructure. The proctorship will be an ongoing position. Work this semester will focus on data, mostly carried out by Gaia and Sophia, with Scott's assistance. Other areas that need attention are the search functionality, reviewing the Oxygen Author mode, updating the Epidoc XSL used for display, 
+
+_People_
+* Gaia Gianni (Graduate proctor: text encoding, documentation, proofreading)
+* Sophia Papandonatou (encoding)
+* Elli Mylonas (consultation and some supervision, CSS, XSLT)
+* Scott DiGiulio (Approving data pull requests, XSLT)
+* volunteer contribution from Luther Karper (encoding, adding persName information)
+
+_Repositories and Issues_
+* Data Repository (and data issues): https://github.com/Brown-University-Library/usep-data
+* Image Repository: https://github.com/Brown-University-Library/usep-images
+* Code Repository (and framework issues): https://github.com/Brown-University-Library/usepweb_project
+
+## Encoding and Schema
+* Add new inscriptions (GG, SP)
+* Add transcriptions to "metadata only" inscriptions  (GG, SP)
+* Encode names (GG, SP, LK)
+* Redo Bibliography data structure (EM, SJD to begin with)
+    This is a big project, and may not happen until the summer. 
+    * We have to explore the best way to handle bibliography, either in Zotero, or, more likely, in TEI `<bibl>s` so that it will continue to be a stand-alone data component. 
+    * Once the data structure is agreed upon, SJD/EM will have to transform the current bibliography into the new format. 
+    * EM/SJD recode the inscription display XSLT to handle the new bibliography
+    * Work with Birkin or a student to recode the bibliographic handling on the citations page.
+
+## Oxygen Author Mode (EM, about 15 hours)
+* Add new encoding features for provenance (etc.)
+* Improve the proofreading view
+* Fix existing bugs, primarily with 2nd order controlled vocabularies  
+* Add Schematron rules 
+
+## Display and Framework
+* Mostly make changes requested by John Bodel to inscription display page (in issues)
+* Update and test latest Epidoc stylesheets (EM, SJD) (10 hours)
+* Add more language handling (will require modifications in Oxygen, inscription display and perhaps framework) (EM, SJD, maybe BD)
+* Make search page work (BD, EM, SJD)
+    This is a largish and important component that should have priority. The search page has never worked correctly. This requires effort from Birkin, possibly with EM to make adjustments to the Solr scripts and fields. A student could be part of this effort, working under BD's supervision.
+
+## Encoding Documentation (GG, some contributions from SJD, EM)
+* Create USEP encoding doc based on any older information we have. 
+* Link to Epidoc Guidelines and USEP examples. 
+
+
