@@ -3,10 +3,11 @@
 USEP is receiving renewed attention because the department has funded a graduate student proctor and an undergraduate encoder. Although most of their work is devoted to cleaning up old content and adding new inscriptions and images, this has resulted in weekly meetings, and a plan to resume work on the display and infrastructure. The proctorship will be an ongoing position. Work this semester will focus on data, mostly carried out by Gaia and Sophia, with Scott's assistance. Other areas that need attention are the search functionality, reviewing the Oxygen Author mode, updating the Epidoc XSL used for display, adding encoding documentation. John Bodel and Scott DiGiulio will be teaching the Roman epigraphy seminar at the American Academy in Rome (AAR) this summer so components relevant to that work need to be finished by end of May.
 
 _People_
-* Gaia Gianni (Graduate proctor: text encoding, documentation, proofreading)
-* Sophia Papandonatou (encoding)
+* John Bodel Principal Investigator
+* Scott DiGiulio, Project Manager (Approving data pull requests, XSLT)
+* Gaia Gianni, Graduate proctor: text encoding, documentation, proofreading)
+* Sophia Papandonatou, undergraduate encoder
 * Elli Mylonas (consultation and some supervision, CSS, XSLT)
-* Scott DiGiulio (Approving data pull requests, XSLT)
 * volunteer contribution from Luther Karper (encoding, adding persName information)
 
 _Repositories and Issues_
