@@ -1,3 +1,4 @@
-Welcome to the usep-data wiki!
+Welcome to the U.S. Epigraphy Project!
 
 TOC here
+* 
