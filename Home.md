@@ -1,3 +1,3 @@
 Welcome to the usep-data wiki!
 
-<p>this is a paragraph</p>
+<b>this is a paragraph</b>
