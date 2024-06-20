@@ -3,16 +3,13 @@ Each USEP inscription has a unique identifier. These may be used to cite a USEP 
 The USEP number is made up of three elements: 1) the USEP collection code, 2) the language indicator, and 3) the inventory or accession number of the inscription in its collection. The three elements are listed in order and are separated by dots.
 
 1. USEP collection code: normally encoders will not create USEP codes but will use existing codes or, in the case of new collections, will be given new collection codes by the USEP Director or Project Manager. Please do not try to form your own collection code. 
-
 _Note_: USEP collection codes are constructed on the same principle as URL addresses, listing locator elements in descending order of specificity, separated by dots: 
 * U.S. Postal code state abbreviation
 * City or town name, normally abbreviated as follows: if the settlement has a single name, a 3-5-letter abbreviation of the name (e.g. Bos = Boston, Princ = Princeton); if it has a two (or more) word name, a 2 or 3-letter acronym/abbreviation (e.g. NY = New York, SF = San Francisco, SL = St. Louis, MS = Mississippi State) [S = San, Saint].
 * Institution that holds the inscription, normally abbreviated on the same principles as the city name
 * Repository name (where relevant, in the case of institutions holding more than one collection), abbreviated
-
 1. Language code: an abbreviated indication of the language (as opposed to the script) of the text, in most cases either “G” for “Greek” or “L” for “Latin”. In the case of bi- or tri-lingual texts, list the relevant language codes in order of presumed priority (e.g. “GL” or “LG”, depending upon context: see further below under “Summary”)
 * Note that the language as it appears in Author Mode is not the same as the information that is actually entered into the EpiDoc file in Text Mode. The Author Mode value is intended to be clear to the person entering or reading the inscription. The code that is entered into the EpiDoc file is a universally recognized 3 letter language code which is described in more detail below under “Summary > Language”.
-
 1. Accession number: the inventory or accession number of the inscribed object in its collection, normally indicated by a combination of letters and numbers separated by punctuation. 
 * Collection accession numbers are unpredictable, and can contain spaces, ampersands (&), plus signs (+), hashes (#) and other characters that may cause difficulties either when they appear in a URL or to the applications that generate the USEP website. There are therefore two forms of the USEP id. One, which we refer to as the standard, or human readable, form contains the accession number as it appears in the museum or collection, including these special symbols, if they are used. The other, which we refer to as the “clean id” has some standard substitutions for the troublesome characters. The name of the file should match the clean id. 
 List substitutions here, with examples (COMING SOON).
@@ -22,7 +19,7 @@ List substitutions here, with examples (COMING SOON).
 N.B. For every entry designated “-mdn”, indicate briefly in the Commentary section the reason for the designation by identifying the nature of the “modernity”. E.g. “plaster cast”; “modern text carved onto an ancient ash urn; text combines two known inscriptions”; “letters cut by machine tool”; “garbled epitaph with implausible names”; “copy of CIL 6.3276 in the Vatican Museums, Rome”; etc.
 
 
-Examples:
+Examples
 `NJ.Princ.PU.AM.G.2003-96`  A Greek inscription in the Princeton University Art Museum, Princeton, New Jersey 
 `VA.GladeSpring.PHHS.L.02-mdn`  A modern copy of an ancient inscription (plaster cast) at Patrick Henry High School in Glade Spring, Virginia
 `NY.NY.MMA.E.22.139.61`  An Etruscan inscription in the Metropolitan Museum of Art in New York City, New York
