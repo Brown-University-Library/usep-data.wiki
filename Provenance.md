@@ -51,6 +51,7 @@ To document the original findspot, code as follows:
 </history>``
 
 To document a transfer to a museum, the “transferred” type should be used:
+
 ``<history>
 	<provenance type="found" >
 		<p>In a vineyard outside <placeName>Rome</placeName> in 
@@ -63,6 +64,7 @@ To document a transfer to a museum, the “transferred” type should be used:
 </history>``
 
 If additional details about museum acquisitions are known, a combination of type + subtype can specify or further define the nature of the event. For example, it is possible to include that the object was `<provenance type="transferred" subtype="acquired">`:
+
 ``<history>
 <provenance type="found" >
 <p>Found in a vineyard outside<placeName>Rome</placeName> in <date when="1975">1975</date></p>
