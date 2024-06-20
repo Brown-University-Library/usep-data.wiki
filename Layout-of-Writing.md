@@ -4,7 +4,7 @@ Information related to the layout of writing on the text-bearing object is inclu
 
 1. Columns and Lines (`fileDesc/sourceDesc/msDesc/physDesc/objectDesc/layoutDesc/layout/@columns`;  `fileDesc/sourceDesc/msDesc/physDesc/objectDesc/layoutDesc/layout/@writtenLines`)
 
-* Indicate the number of lines of writing preserved. Only if three or more lines are clearly arranged in a column, mark the text as in 1 column. 
+    * Indicate the number of lines of writing preserved. Only if three or more lines are clearly arranged in a column, mark the text as in 1 column. 
 
 # Notes
 
