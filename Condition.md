@@ -1,6 +1,6 @@
 Information on the physical condition of a text-bearing object is located at `fileDesc/sourceDesc/msDesc/physDesc/objectDesc/supportDesc/condition/@ana`.
 
-## Directions ##
+## Encoding Directions ##
 
 Using the Author Mode template, select from the drop-down list (controlled vocabulary) the most appropriate term to describe the condition of the inscription itself. The categories for describing the condition of the inscribed object are:
 
