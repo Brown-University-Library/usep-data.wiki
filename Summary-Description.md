@@ -1,1 +1,3 @@
+# Encoding Directions
+
 Write a brief, synthetic “summary description of the inscribed text”. This will be displayed as the second line, under the inscription’s ID on the collection page; in the raw XML, this is under `fileDesc/sourceDesc/msDesc/msContents/msItem/p`. These descriptions should be short but precise. Normally, they will indicate the type of inscription and a principal name or names (or other feature of identity) associated with it. Typical summaries include “epitaph of Ti. Claudius Severus”, “military diploma of a soldier of the legio III Gemina”, “dedication by a freedwoman to her patron, Pompeia Fortunata”.
