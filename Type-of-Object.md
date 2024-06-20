@@ -26,10 +26,10 @@ Using the author mode template, select from a drop-down list (controlled vocabul
     * tag / token (tessera)
     * toiletries
     * other (instrumentum)
-- - - - - - 
-    * fragment
-    * other (object)
-    * unknown
+- - - - - -  
+* fragment
+* other (object)
+* unknown
 
 ##Notes##
 Since many epitaphs are carved on thin pieces of stone that differ in type only by shape or degree of workmanship, it is important to distinguish between the categories of **slab**, **tablet**, and **stele**. A **slab** is any piece of stone of any shape, polished smooth to receive a text on one side but with the edges of the stone unfinished, normally intended to be mounted in a wall or displayed horizontally like a tabletop. The stone may be squared off into a rectilinear shape, and it may or may not have an area for the text (a “campus”) demarcated near the center of the inscribed face, but if the edges are not smoothed and finished, it should be classified as a **slab** rather than a **tablet**, which is to be distinguished from a slab mainly by this criterion of having a demarcated campus (field for the text) and finished edges. **Tablets** may be rectilinear or circular and of any size. Some editors use the term “panel” or “plaque” to describe what USEP calls a “tablet” (or sometimes even “slab”): look at a photo or drawing, if you can, in order to determine the correct classification according to USEP Guidelines.
