@@ -15,7 +15,7 @@ If more information is known, each @type element can have its own @subtype attri
 * standard values for subtype on <provenance type="found">
     * "discovered"
     * "rediscovered"
-    *"first-recorded"
+    * "first-recorded"
 * standard values for subtype on <provenance type="observed">
     * "seen"
     * "recorded"
