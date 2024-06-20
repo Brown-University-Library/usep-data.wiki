@@ -66,11 +66,11 @@ To document a transfer to a museum, the “transferred” type should be used:
 If additional details about museum acquisitions are known, a combination of type + subtype can specify or further define the nature of the event. For example, it is possible to include that the object was `<provenance type="transferred" subtype="acquired">`:
 
 ``<history>
-<provenance type="found" >
+<provenance type="found">
 <p>Found in a vineyard outside<placeName>Rome</placeName> in <date when="1975">1975</date></p>
 </provenance>
 <provenance type="transferred" subtype="acquired"> 
-<p>Acquired by the <orgName role=”recipient”>Yale Art Museum</orgName> through <persName role=”donor”>Dell’s</persName> family donation in <date when="2011">2011</date></p>
+<p>Acquired by the <orgName role="recipient">Yale Art Museum</orgName> through <persName role="donor">Dell's</persName> family donation in <date when="2011">2011</date></p>
 </provenance>
 </history>``
 
