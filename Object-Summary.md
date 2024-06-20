@@ -1,4 +1,4 @@
-* Language
+* [Language](https://github.com/Brown-University-Library/usep-data/wiki/Language)
 * Genre (`fileDesc/sourceDesc/msDesc/msContents/msItem/@class`)
 * Summary Description
 * Object Description
