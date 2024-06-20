@@ -71,9 +71,7 @@ If additional details about museum acquisitions are known, a combination of type
 		<date when="1975">1975</date></p>
 	</provenance>
 	<provenance type="transferred" when="2011">
-		<p>Acquired by the <orgName role="acquirer">Yale 
-		Art Museum</orgName> through <persName role="donor">Dell</persName> 
-		family’s donation in <date>2011</date></p>
+		<p>Acquired by the <orgName role="acquirer">Yale Art Museum</orgName> through <persName role="donor">Dell</persName> family’s donation in <date>2011</date></p>
 	</provenance>
 </history>`
 
