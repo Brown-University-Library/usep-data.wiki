@@ -1,6 +1,6 @@
 # Encoding Directions
 
-1. How was this written (`fileDesc/sourceDesc/msDesc/physDesc/handDesc/handNote/@ana`): Using the Author Mode Template, select from a drop-down list (controlled vocabulary) the most appropriate term to describe the way in which the text was written. The most common type of writing by far is “inscribed”, which is sometimes described by reporting sources as “carved”, “chiseled” or  “engraved”. The categories for describing the types of writing are:
+How was this written (`fileDesc/sourceDesc/msDesc/physDesc/handDesc/handNote/@ana`): Using the Author Mode Template, select from a drop-down list (controlled vocabulary) the most appropriate term to describe the way in which the text was written. The most common type of writing by far is “inscribed”, which is sometimes described by reporting sources as “carved”, “chiseled” or  “engraved”. The categories for describing the types of writing are:
 
 * inscribed
 * stamped
