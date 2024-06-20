@@ -31,15 +31,11 @@ The USEP ID appears in three places:
 1. TITLE (`fileDesc/titleStmt/title`): Put in the USEP number
 1. CLEAN ID (`fileDesc/publicationStmt/idno`): Enter the ID number again, but if there is a difference between the standard and the clean IDs, use the clean ID.
 1. You will have to add the ID one more time, this time in Text Mode. 
-    1.Switch to Text Mode
-    You will see the following XML code:
-
-`<publicationStmt>
+    1.Switch to Text Mode. You will see the following XML code:`<publicationStmt>
 	<authority>Brown University</authority>
 	<idno type="USEpigraphy"
 	 xml:id="NJ.Princ.PU.AM.L.y1985-34">Repeat USEP ID</idno>
 </publicationStmt>`
-
     1. Replace the text “`Repeat USEP ID`”, with the standard ID number (you can just copy and paste).
     1. You can now switch back to Author Mode
 
