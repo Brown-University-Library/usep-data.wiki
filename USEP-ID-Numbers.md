@@ -21,9 +21,10 @@ N.B. For every entry designated “-mdn”, indicate briefly in the Commentary s
 
 
 Examples
-`NJ.Princ.PU.AM.G.2003-96`  A Greek inscription in the Princeton University Art Museum, Princeton, New Jersey 
-`VA.GladeSpring.PHHS.L.02-mdn`  A modern copy of an ancient inscription (plaster cast) at Patrick Henry High School in Glade Spring, Virginia
-`NY.NY.MMA.E.22.139.61`  An Etruscan inscription in the Metropolitan Museum of Art in New York City, New York
+
+* `NJ.Princ.PU.AM.G.2003-96`  A Greek inscription in the Princeton University Art Museum, Princeton, New Jersey 
+* `VA.GladeSpring.PHHS.L.02-mdn`  A modern copy of an ancient inscription (plaster cast) at Patrick Henry High School in Glade Spring, Virginia
+* `NY.NY.MMA.E.22.139.61`  An Etruscan inscription in the Metropolitan Museum of Art in New York City, New York
 
 The USEP ID appears in three places:
 1. TITLE (`fileDesc/titleStmt/title`): Put in the USEP number
