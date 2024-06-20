@@ -1,3 +1,4 @@
+* [Getting Ready to Encode a USEP Edition](https://github.com/Brown-University-Library/usep-data/wiki/Getting-Ready-to-Encode-a-USEP-EpiDoc-XML-file)
 * [Metadata Encoding](https://github.com/Brown-University-Library/usep-data/wiki/Metadata-Encoding)
 * [Transcription Encoding](https://github.com/Brown-University-Library/usep-data/wiki/Transcription-Encoding)
 * [Commentary Encoding](https://github.com/Brown-University-Library/usep-data/wiki/Commentary-Encoding)
