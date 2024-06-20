@@ -1,4 +1,4 @@
-## Encoding Directions ##
+# Encoding Directions 
 
 Information describing the material of an object is located at `fileDesc/sourceDesc/msDesc/physDesc/objectDesc/supportDesc/@ana`.
 
