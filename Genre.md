@@ -1,7 +1,7 @@
 An object's genre is defined under `fileDesc/sourceDesc/msDesc/msContents/msItem/@class`. Select from the drop-down list (controlled vocabulary) the genre of the inscription text. Most inscriptions will be epitaphs or dedications, of one form or another. More than one genre can be selected.
 
 The categories of genre (or type) of inscription text are:
-
+| category | controlled vocabulary |
 | --- | --- |
 | text types | epitaph funerary (other) dedication label building place marker | 
 | forms | list verse |
