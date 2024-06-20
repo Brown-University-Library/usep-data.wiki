@@ -1,4 +1,4 @@
-* Type of Object (`fileDesc/sourceDesc/msDesc/physDesc/objectDesc/@ana`)
-* Material (`fileDesc/sourceDesc/msDesc/physDesc/objectDesc/supportDesc/@ana`) 
-* Dimensions (`fileDesc/sourceDesc/msDesc/physDesc/objectDesc/supportDesc/support/dimensions`) 
-* Condition (`fileDesc/sourceDesc/msDesc/physDesc/objectDesc/supportDesc/condition/@ana`)
+# [Type of Object (`fileDesc/sourceDesc/msDesc/physDesc/objectDesc/@ana`)](https://github.com/Brown-University-Library/usep-data/wiki/Type-of-Object)
+# [Material (`fileDesc/sourceDesc/msDesc/physDesc/objectDesc/supportDesc/@ana`)](https://github.com/Brown-University-Library/usep-data/wiki/Object-Dimensions)
+# [Dimensions (`fileDesc/sourceDesc/msDesc/physDesc/objectDesc/supportDesc/support/dimensions`)](https://github.com/Brown-University-Library/usep-data/wiki/Object-Dimensions)
+# [Condition (`fileDesc/sourceDesc/msDesc/physDesc/objectDesc/supportDesc/condition/@ana`)](https://github.com/Brown-University-Library/usep-data/wiki/Condition)
