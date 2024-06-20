@@ -1,12 +1,12 @@
 An object's genre is defined under `fileDesc/sourceDesc/msDesc/msContents/msItem/@class`. Select from the drop-down list (controlled vocabulary) the genre of the inscription text. Most inscriptions will be epitaphs or dedications, of one form or another. More than one genre can be selected.
 
 The categories of genre (or type) of inscription text are:
-| category | controlled vocabulary |
-| --- | --- |
-| text types | epitaph; funerary (other); dedication; label; building; place marker | 
-| forms | list; verse |
-| functions | document; honorific; magic; defixio | 
-|  | other; unknown |
+: | category | controlled vocabulary | :
+: | --- | --- | :
+: | text types | epitaph; funerary (other); dedication; label; building; place marker | :
+: | forms | list; verse | :
+: | functions | document; honorific; magic; defixio | :
+: |  | other; unknown | :
 
 An **epitaph** is a text that commemorates the death of a particular person or group of persons. Many, but not all, epitaphs are cast in the form of dedications “to the Dead” or “to the Divine Spirits” or “to” a particular person or persons; for the sake of simplicity, however, this largest category of inscriptions (both in the USEP collection and in general in classical antiquity) is treated by us (and by epigraphists generally) as a separate group.
 An epitaph does not have to be cast in the form of a dedication—many epitaphs simply record the name of the deceased or the death of the commemorated as a simple declarative statement—but not all texts associated with tombs or graves are epitaphs. Some, for example, make statements about the plot-size, or impose fines for violating the monument, or threaten harm to violators, or confirm rights of way and access to the monument. These and similar texts should be classified as **funerary (other)**.
