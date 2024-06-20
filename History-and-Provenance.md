@@ -1,5 +1,5 @@
-# Is the Inscription Modern?
-# Dates (`fileDesc/sourceDesc/msDesc/history/origin/date`)
-## Dating Criteria
-# Location (`fileDesc/sourceDesc/msDesc/history/origin/placeName/@ref`)
-# Provenance
+# [Is the Inscription Modern?](https://github.com/Brown-University-Library/usep-data/wiki/Is-the-Inscription-Modern%3F)
+# [Dates (`fileDesc/sourceDesc/msDesc/history/origin/date`)](https://github.com/Brown-University-Library/usep-data/wiki/Dates)
+## [Dating Criteria](https://github.com/Brown-University-Library/usep-data/wiki/Dating-Criteria)
+# [Location (`fileDesc/sourceDesc/msDesc/history/origin/placeName/@ref`)](https://github.com/Brown-University-Library/usep-data/wiki/Location)
+# [Provenance](https://github.com/Brown-University-Library/usep-data/wiki/Provenance)
